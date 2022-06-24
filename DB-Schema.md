@@ -1,1 +1,1 @@
-![extraMedium Schema](https://user-images.githubusercontent.com/99838762/175657350-c6644148-0401-4ae7-9418-283794ab10b3.png)
+![extraMedium Schema (1)](https://user-images.githubusercontent.com/99838762/175697039-50c554f3-da9b-4ebe-9569-e490f2ca0e52.png)
